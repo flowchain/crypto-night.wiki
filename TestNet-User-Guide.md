@@ -1,8 +1,9 @@
 
 
-## Step 1: 執行環境
+## Step 1: 準備工作
 
-請參考 [README.md](https://github.com/flowchain/flowchain-hybrid/blob/master/README.md)。
+* 執行環境：請參考 [README.md](https://github.com/flowchain/flowchain-hybrid/blob/master/README.md)
+* ERC-20 錢包：請使用 MetaMask 申請新的乙太錢包
 
 ## Step 2: 安裝 Flowchain Hybrid
 
