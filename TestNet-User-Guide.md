@@ -27,7 +27,7 @@ $ npm install
 
 請注意，訊息簽署後，錢包地址即不可修改。
 
-## Step 6: 設定 Miner Wallet Address
+## Step 4: 設定 Miner Wallet Address
 
 ```
 var miner = new Miner({
