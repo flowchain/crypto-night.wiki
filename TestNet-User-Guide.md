@@ -25,7 +25,7 @@ $ npm install
 * 請將 `hello@flowchain.io` 替換為 email（必須與 testnet 申請表必須一致）
 * 請將 `0xc85b0B3DC93e6BE5A15df75F89AcC6855CBf4252` 替換為 Ethereum 錢包地址
 
-請注意，訊息簽署後，錢包地址即不可修改。
+請注意，訊息簽署後，錢包地址即不可修改。可以使用 [verifySig](https://etherscan.io/verifySig) 檢查 Signed Message 是否功能。
 
 ## Step 4: 設定 Miner Wallet Address
 
