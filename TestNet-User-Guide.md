@@ -2,9 +2,8 @@
 
 ## Step 1: 準備工作
 
-* 執行環境：請參考 [README.md](https://github.com/flowchain/flowchain-hybrid/blob/master/README.md)
+* Node.js 執行環境：請參考 [README.md](https://github.com/flowchain/flowchain-hybrid/blob/master/README.md)
 * ERC-20 錢包：請使用 MetaMask 申請新的乙太錢包
-* 了解 FLC 區塊獎勵技術架構
 
 ## Step 2: 安裝 Flowchain Hybrid
 
@@ -28,7 +27,30 @@ $ npm install
 
 請注意，訊息簽署後，錢包地址即不可修改。
 
-## Step 4: 提交 Signed Message
+## Step 6: 設定 Miner Wallet Address
+
+```
+var miner = new Miner({
+  // Use Flowchain testnet
+  servers: [
+    {
+      id: 0,
+      host: "testnet.pool.flowchain.io",
+      port: process.env.POOL_PORT || 3333
+    }
+  ],
+  apiServer: {
+    host: process.env.API_HOST || '127.0.0.1',
+    port: process.env.API_PORT || '55752'
+  },
+  // the server id to use    
+  serverId: 0,
+  worker: "flowchain-testnet",
+  miner: '填入礦工錢包地址'
+});
+```
+
+## Step 5: 提交 Signed Message
 
 請將簽署完成的訊息提交至 [Flowchain Validator Form](https://flowchain.typeform.com/to/Z6HpXp)
 
