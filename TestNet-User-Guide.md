@@ -4,6 +4,7 @@
 
 * 執行環境：請參考 [README.md](https://github.com/flowchain/flowchain-hybrid/blob/master/README.md)
 * ERC-20 錢包：請使用 MetaMask 申請新的乙太錢包
+* 了解 FLC 區塊獎勵技術架構
 
 ## Step 2: 安裝 Flowchain Hybrid
 
