@@ -40,3 +40,9 @@ $ npm install
   "version": "2"
 }
 ```
+
+## Final: 區塊獎勵與 Accredited Miners
+
+測試網在成功產生 1,200 個區塊後，自動發放 200 個 FLC 做為獎勵，未來亦可加入 [Accredited Miners
+](https://flowchain.co/block-producer.html) 計畫。
+
