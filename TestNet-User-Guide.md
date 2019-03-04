@@ -18,11 +18,10 @@ $ npm install
 * 請使用 [eth message sign](https://www.mycrypto.com/sign-and-verify-message/sign) 簽署以下訊息。
 
 ```
-[Flowchain.io 20/02/2019 01/01/1900 hello@flowchain.io 0xc85b0B3DC93e6BE5A15df75F89AcC6855CBf4252]
+[Flowchain.io AUTHCODE 0xc85b0B3DC93e6BE5A15df75F89AcC6855CBf4252]
 ```
 
-* 請將 `01/01/1900` 替換為出生日期（必須與 testnet 申請表必須一致）
-* 請將 `hello@flowchain.io` 替換為 email（必須與 testnet 申請表必須一致）
+* 請將 `AUTHCODE` 替換 Flowchain 寄出的專屬驗證嗎，驗證碼將自動發送至 Candy Program 申請表上的信箱
 * 請將 `0xc85b0B3DC93e6BE5A15df75F89AcC6855CBf4252` 替換為 Ethereum 錢包地址
 
 請注意，訊息簽署後，錢包地址即不可修改。Flowchain 會自動驗證錢包是否簽署成功；可以使用 [verifySig](https://etherscan.io/verifySig) 手動檢查訊息是否功能簽署。
