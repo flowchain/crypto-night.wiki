@@ -21,8 +21,8 @@ $ npm install
 [Flowchain.io AUTHCODE 0xc85b0B3DC93e6BE5A15df75F89AcC6855CBf4252]
 ```
 
-* 請將 `AUTHCODE` 替換 Flowchain 寄出的專屬驗證嗎，驗證碼將自動發送至 Candy Program 申請表上的信箱
-* 請將 `0xc85b0B3DC93e6BE5A15df75F89AcC6855CBf4252` 替換為 Ethereum 錢包地址
+* 請將 `AUTHCODE` 替換 Flowchain 寄出的專屬驗證嗎，驗證碼將在工作坊期間發送至 Candy Program 申請表上的信箱
+* 請將 `0xc85b0B3DC93e6BE5A15df75F89AcC6855CBf4252` 替換為自已的 Ethereum 錢包地址
 
 請注意，訊息簽署後，錢包地址即不可修改。Flowchain 會自動驗證錢包是否簽署成功；可以使用 [verifySig](https://etherscan.io/verifySig) 手動檢查訊息是否功能簽署。
 
@@ -64,6 +64,6 @@ var miner = new Miner({
 
 ## Final: 區塊獎勵與 Accredited Miners
 
-測試網在成功產生 1,200 個區塊後，自動發放 200 個 FLC 做為獎勵，未來亦可加入 [Accredited Miners
+測試網在成功產生 1,200 個區塊後，系統將於 3 天後批次發放 200 個 FLC 做為獎勵，未來亦可加入 [Accredited Miners
 ](https://flowchain.co/block-producer.html) 計畫。
 
