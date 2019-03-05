@@ -67,3 +67,4 @@ var miner = new Miner({
 測試網在成功產生 1,200 個區塊後，系統將於 3 天後批次發放 200 個 FLC 做為獎勵，未來亦可加入 [Accredited Miners
 ](https://flowchain.co/block-producer.html) 計畫。
 
+請使用 [Testnet Console](https://flowchain.co/testnet.html) 檢查礦工狀態。  
