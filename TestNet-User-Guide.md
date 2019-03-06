@@ -56,7 +56,7 @@ var miner = new Miner({
 ```
 {
   "address": "0xc85b0b3dc93e6be5a15df75f89acc6855cbf4252",
-  "msg": "[Flowchain.io 20/02/2019 01/01/1900 hello@flowchain.io 0xc85b0B3DC93e6BE5A15df75F89AcC6855CBf4252]",
+  "msg": "[Flowchain.io RY32C 0xc85b0b3dc93e6be5a15df75f89acc6855cbf4252]",
   "sig": "0x88cddf20557862958c4761f2b707b92355e8ba95465437878321fcdcf87db40162e85f84a03692b0baac6329d2636f4e77e3df96d1578eafdb6636760941aa1e1b",
   "version": "2"
 }
